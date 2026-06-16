@@ -1,0 +1,39 @@
+# robots.txt для shnepe social network
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /assets/uploads/
+Disallow: /login.php
+Disallow: /register.php
+Disallow: /forgot-password.php
+Disallow: /settings.php
+Disallow: /messages.php
+Disallow: /logout.php
+
+# Карта сайта
+Sitemap: http://localhost/sitemap.xml
+
+# Задержка между запросами
+Crawl-delay: 5
+
+# Запрет для определенных ботов
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+# Разрешить основным поисковикам
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+User-agent: Bingbot
+Allow: /
